@@ -8,7 +8,7 @@ The output directory itself is never deleted; it is created only if missing.
 
 import os
 
-SENTENCE = "I missed standup because my robot vacuum mapped the hallway, booked it as a meeting room, and has been giving my update to the cat since 9 a.m."
+SENTENCE = "I missed standup because my robot vacuum mapped the hallway, renamed it the war room, and has been giving my update to the cat since 9 a.m."
 
 
 def main():
